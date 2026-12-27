@@ -1,0 +1,12 @@
+# juiced2-nx: hand-written inline natives (app/src/cpu/hot/banjo_hand_natives.h).
+# tools/localize_native.py places each in front of its generated copy everywhere that copy is used (both standalone
+# and inlined inside callers' bulk copies).
+823E3020 id=82C111C0 exact=r3   # XDK CRT memcpy (inlined into 73 hot copies; 9.8% Render Thread + World View Rend)
+823E0410 id=82C116F0 exact=r3   # XDK CRT memset (inlined into hot copies)
+823E3478 id=J2WordCopy exact=r3 # XDK CRT word copy
+82083728 id=J2Mat3x4Mul         # ARM64 NEON 3x4 affine matrix multiply (inlined into 48 hot copies)
+82239B08 id=J2Mat3x4Inv         # 3x4 affine matrix inverse (inlined into 11 hot copies)
+8224A2D0 id=J2CrowdAppendBones exact=r3 # Crowd spectator bone-batch appender (inlined into sub_8224B5B8, 12.2% RT)
+8242DFD8 id=J2XMemCpy exact=r3          # XDK XMemCpy (inlined into sub_8223DB60 and callers)
+822597F0 id=J2MorphSaxpy                # 2-pass NEON float32 morph SAXPY (inlined into sub_8223DB60, 16-38% MT)
+822D6DC0 id=J2SelectTechnique exact=r3  # Shader technique index selector (inlined into 56 hot copies)

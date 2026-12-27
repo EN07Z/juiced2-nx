@@ -1,0 +1,49 @@
+# juiced2-nx: overrides from codegen/built_ptr_scan.
+
+[functions]
+
+# Callback pointer built via lis r11,0x8241 / addi r5,r11,30456 at 0x8241772C (stored to [r3+16]).
+"0x824176F8" = { }
+
+# Virtual-table entries in .rdata after unconditional branches (missed by initial boundary scan, hit e.g. 0x823A2EE0 XAudio callback/vtable).
+"0x820B8758" = { }
+"0x820B8768" = { }
+"0x821314D0" = { }
+"0x82131530" = { }
+"0x8213DCB0" = { }
+"0x8213DF00" = { }
+"0x82146FA0" = { }
+"0x82259770" = { }
+"0x822597E0" = { }
+"0x822A9FF0" = { }
+"0x822C5648" = { }
+"0x82314D20" = { }
+"0x82317208" = { }
+"0x82317358" = { }
+"0x82317368" = { }
+"0x82318DE0" = { }
+"0x8231A718" = { }
+"0x8231A728" = { }
+"0x82334168" = { }
+"0x82370788" = { }
+"0x82370E48" = { }
+"0x82373A48" = { }
+"0x823A2EE0" = { }
+"0x823A3E40" = { }
+"0x823B0DF0" = { }
+"0x823B0E18" = { }
+"0x823B0E20" = { }
+"0x823B0E48" = { }
+"0x823B0E60" = { }
+"0x823B0E78" = { }
+"0x823B0E88" = { }
+"0x823B1F88" = { }
+"0x823B1F90" = { }
+"0x823B1FC8" = { }
+"0x823B32F0" = { }
+"0x823B3338" = { }
+"0x823D1380" = { }
+"0x823D2798" = { }
+"0x824609F8" = { }
+"0x8246BE58" = { }
+

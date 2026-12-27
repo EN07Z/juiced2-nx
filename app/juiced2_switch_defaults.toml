@@ -1,0 +1,248 @@
+# Juiced 2: Hot Import Nights for the Switch: the fixed settings, compiled into the NRO
+# (app/CMakeLists.txt, src/renut_app.h BuiltInConfig) and applied before the SD card's juiced2.toml,
+# which holds the player's options (app/juiced2_switch.toml).
+gpu_plugin = ""
+masseffect_renderer_native = false
+gpu_allow_invalid_fetch_constants = true
+readback_memexport = false
+readback_memexport_fast = false
+disable_msaa = false
+msaa_level = 1
+banjo_shader_misses = ""
+log_level = "off"
+log_file_writer = false
+switch_software_keyboard = true
+banjo_show_profiler = false
+banjo_show_fps = false
+banjo_stall_watch_seconds = 0
+switch_profile_stacks = false
+banjo_cpu_profiler = false
+banjo_cpu_enhancements = true
+banjo_noncpu_enhancements = true
+banjo_wait_blocking_ring = true
+banjo_mesa_disk_cache_off = true
+masseffect_native_pipelines_prewarm = true
+banjo_prewarm_threads = 1
+banjo_ring_edram_memo = true
+banjo_ring_constants_dedupe = true
+banjo_note_shader_fast = true
+banjo_ring_target_memo = true
+banjo_ring_wait_vblank = true
+banjo_ring_vertex_containment = true
+banjo_ring_vertex_persistent = true
+banjo_ring_vertex_persistent_mb = 64
+banjo_ring_vertex_persistent_submitted = true
+banjo_ring_index_epoch = true
+banjo_direct_state = false
+masseffect_native_flat_identity = true
+masseffect_native_fast_pair = true
+masseffect_native_raw_microcode = true
+masseffect_native_pm4_fast = true
+masseffect_native_compare_fast = true
+masseffect_native_fast_copy = true
+masseffect_native_fast_copy_verify = 256
+masseffect_native_fingerprint_mode = 2
+banjo_ring_pmull_fingerprint = true
+masseffect_native_dedupe_max_fingerprint = 16384
+masseffect_native_indices_cache = true
+masseffect_native_upload_memory = 1
+masseffect_native_verify_n = 2048
+masseffect_notify_no_lock = true
+masseffect_native_deferred_recording = true
+masseffect_deferred_native_fast = true
+masseffect_deferred_native_update = true
+banjo_deferred_core = 0
+banjo_gpu_boost = true
+banjo_cpu_guest_cas_no_barrier = true
+kernel_critsec_pcr_owner = true
+thread_signal_skip_idle = true
+banjo_cpu_native_bulk = true
+banjo_hot_guard_calls = 0
+banjo_hot_guard_period = 0
+banjo_renderer = "renut"
+renut_gpu_backend = "deko3d"
+renut_post_process_precision = "Game"
+banjo_renut_blend_skip = false
+banjo_renut_alpha_to_mask_test = true
+banjo_renut_depth_words_stencil = true
+banjo_renut_half_pixel_offset = true
+banjo_renut_point_minmax_radius = true
+banjo_deko3d_draw_resolves = true
+banjo_gpu_depth_words_view = true
+banjo_deko3d_depth_compression = true
+banjo_deko3d_zcull = true
+banjo_deko3d_alpha_spec = true
+banjo_deko3d_tess_spec = true
+banjo_deko3d_vs_outputs = true
+banjo_deko3d_uam_prmt = true
+banjo_deko3d_uam_gvn = true
+banjo_deko3d_uam_uniform_branches = true
+banjo_deko3d_early_hoist = true
+banjo_renut_resolve_skip = true
+banjo_renut_depth_words_lazy = true
+banjo_deko3d_barrier_merge = true
+banjo_deko3d_barrier_lean = true
+banjo_deko3d_depth_handover = true
+banjo_deko3d_depth24 = true
+banjo_deko3d_push_constants = true
+banjo_deko3d_ring_cleaner = true
+banjo_deko3d_kick_submit = false
+banjo_late_input = false
+banjo_deko3d_latency_trim = false
+banjo_display_sync = true
+banjo_display_phase_auto = true
+banjo_display_phase_max_us = 12000
+banjo_deko3d_txq_constants = true
+banjo_deko3d_early_z = true
+banjo_deko3d_gpr32 = false
+banjo_deko3d_light_branch = false
+banjo_deko3d_skin_once = true
+banjo_deko3d_eager_kicks = false
+banjo_renut_smaa = false
+banjo_renut_smaa_handheld = false
+banjo_renut_smaa_docked = false
+banjo_deko3d_float_depth_unorm24 = true
+banjo_renut_render_height_handheld = 720
+banjo_renut_render_height_docked = 1080
+banjo_renut_display_height_docked = 1080
+banjo_renut_upscale_filter = 0
+banjo_renut_host_mips = false
+banjo_deko3d_async_variants = true
+banjo_renut_stall_present = false
+banjo_renut_device_swizzle = true
+banjo_deko3d_uam_wide_rows = true
+banjo_renut_game_gamma = false
+banjo_renut_store_cards = true
+banjo_renut_cpu_memos = true
+banjo_renut_pipeline_memo = true
+renut_gpu_profile = 0.0
+banjo_renut_diag_resolve_trace = false
+banjo_renut_diag_gpu_shaders = false
+target_refreshRate = -1
+banjo_renut_dynamic_resolution = false
+banjo_renut_dynamic_resolution_handheld = false
+banjo_renut_dynamic_resolution_docked = false
+banjo_renut_dynamic_handheld_low = 540
+banjo_renut_dynamic_handheld_high = 720
+banjo_renut_dynamic_docked_low = 720
+banjo_renut_dynamic_docked_high = 1080
+banjo_renut_dynamic_steps = 4
+banjo_renut_dynamic_gpu_ms = 34.5
+banjo_renut_dynamic_up_s = 1.0
+banjo_system_core = 1
+banjo_system_core_compiles = false
+banjo_system_core_uam = false
+banjo_system_core_xma = false
+banjo_system_core_mixer_priority = 45
+banjo_renut_host_packets = false
+banjo_renut_literals_resident = true
+banjo_renut_replay_lookahead = false
+banjo_renut_texture_slot_skip = false
+banjo_renut_replay_record_prefetch = false
+banjo_renut_shadow_sort = false
+banjo_renut_clear_repeat = true
+banjo_deko3d_provisional_count = true
+banjo_renut_diag_terrain = false
+renut_shadow_resolution = "1x"
+renut_ambient_occlusion = "Half"
+banjo_xma_frame_cache = true
+banjo_xma_frame_cache_mb = 128
+blur_xma_cache_governor = false
+# 0.9.0 Audio stutter fix:
+#   - Inline XMA decode (mode 3) uses the 99.9%-hit RAM cache directly without ~17k/10s cross-core kernel wakes.
+#   - Keep XMA cache at 32 MB with blur_xma_cache_governor = false so the memory governor never chops it to 6 MB
+#     (which dropped cache hit rate 100% -> 18% and caused >50k FFmpeg decodes/10 s in long multi-track sessions).
+#   - Keep XAudio Supervisor (@823A5678, Core 3) and Peon (@823A5740, Core 2) on two separate cores at priority 0x2B
+#     (above ssasr_submit_worker 0x2C on idle Core 2) instead of pinning both onto Core 3 below submit_worker.
+#   - Host condition_variable XAudio barrier (juiced2_xaudio_barrier_sleep) eliminates ~8,000 yields/s and ~743
+#     Horizon 1 ms sleeps/s inside every 5.33 ms audio frame while keeping switch_yield_backoff intact for rare
+#     cross-priority guest spinlocks (0x3B <-> 0x2B) during track loads.
+audio_guest_threads_system_core = false
+audio_xma_in_worker = 3
+audio_xma_kick_without_lock = true
+audio_xma_kick_wake_idle_only = true
+audio_switch_frames_in_queue = 14
+juiced2_xaudio_barrier_sleep = true
+# 0.11.0 balanced Switch core layout (from real Switch HW 0.10.0 video + 0.11.0 live-race profiling):
+#   Core 0 (0x1): Render Thread (D3D) EXCLUSIVELY (no other thread has bit 0 in its mask!).
+#   Core 1 (0x2): renut render (deko3d, 0x2C, ~29-51% on real HW) + lower-priority spillover from Main Thread /
+#                 World View (0x6@2) soaking up idle Core 1 headroom without preempting renut render.
+#   Core 2 (0x4): renut submit (0x2C, separate from renut render 0x2C so wakes stay low & no mutex contention) +
+#                 Main Thread (0x6@2) + World View (0x6@2) + XAudio (@823A5740 0x6@2, @823A5678 0xC@3) + WMA.
+ssasr_submit_worker = true
+ssasr_submit_worker_core = 2
+switch_thread_cores = "Render Thread=0x1,Main Thread=0x6@2,World View=0x6@2,@823A5678=0xC@3,@823A5740=0x6@2,WMA player=0xC@3"
+switch_thread_priorities = "@823A5678=0x2B,@823A5740=0x2B,WMA player=0x2D"
+# Absorb brief 2-20 us cross-core XAudio spinlock (0x825A8550) contention with CPU yield pauses before
+# falling back to svcSleepThread(0) and 100 us backoff (preserving deadlock-free 0x3B <-> 0x2B priority safety).
+switch_yield_spin = 128
+switch_yield_spin_first = 12
+switch_yield_backoff_after = 24
+pes13_offscreen_scale = true
+ssasr_oob_triangles = false
+f3_resolve_lock_readback = true
+banjo_renut_smaa_after_ps = "EDE2688CB15D2456"
+kernel_handle_lookup_striped = true
+kernel_critsec_direct_futex = true
+banjo_renut_deferred_chain = true
+# NEVER ACTED across 41 PC logs and 6 deko3d logs (tools/acted_census.py):
+renut_edram_stencil = false
+sasrt_gpu_skip_cull_both = false
+# Game emits 0 recorded/replayed command buffers and 0 tessellated tile twins in gameplay:
+ultimate_renut_replay_inherit_same = false
+banjo_renut_tile_twin_merge = false
+banjo_renut_tags_check = 256
+# 0.9.0 defaults: locked 30 fps (with CPU yield hint eliminating ~31k/s limiter syscalls) & Switch letter layout
+frame_cap = "30"
+renut_limiter_spin_hint = true
+input_xbox_layout = false
+# GPU + CPU optimizations (native 720p handheld / 1080p docked, DRS off):
+# Shadow map runs every frame (interval = 1) so daylight shadows never flicker at 15 Hz.
+# Cubemap updates 1 face every 2nd frame on even frames (phases 0,2,4 mod 6), staggered away from odd-frame jumbotron/mirror.
+juiced2_cube_interval = 6
+juiced2_shadow_interval = 1
+juiced2_jumbotron_interval = 4
+juiced2_shadow_scale_2_3 = true
+juiced2_shadow_min_indices = 240
+juiced2_native_morph_saxpy = true
+juiced2_natives = true
+juiced2_compare_constants = true
+# 0.12.0 Car resource optimization (player car <10 m stays 100% full detail):
+# Cars account for ~49% of all draw calls in an 8-car pack. Tightening the far-shader threshold (16m -> 10m),
+# raising Juiced 2's directional submesh visibility threshold (2.0x) and culling sub-pixel micro-detail submeshes
+# (<240 indices) on distant/offscreen cars (>=14 m) cuts ~40% of car draws (-21% to -28% total frame draws).
+juiced2_car_near_cm = 1000.0
+juiced2_car_far_cm = 1400.0
+juiced2_car_far_min_indices = 240
+juiced2_car_far_ratio_mul = 2.0
+# 0.12.0 NPC speech & audio balance (matches Xbox 360 loudness & Center dialogue clarity):
+# Juiced 2 routes 100% of NPC voices exclusively to Center (sub_82380808) while internal music/SFX/speech
+# multipliers peak at only 0.105..0.244 under ITU -4.64 dB / -7.66 dB stereo fold.
+# Boost Center weight to 1.35 and apply Switch output gain 1.70 with soft limiter knee 0.80:
+# FL/FR/RL/RR return to Xbox 360 unity (0.996x, +4.6 dB) and Center NPC dialogue gains +10.2 dB with 0 clipping.
+juiced2_audio_center_gain = 1.35
+audio_output_gain = 1.70
+audio_output_knee = 0.80
+# 0.12.0 Shaped HD rumble (Port 543, tuned to blur-nx comfort level):
+# Juiced 2 drives the high-frequency right motor continuously at 0.78-1.00 during 75-100% of racing, which
+# buzzes harshly on Switch HD LRAs in raw mode. Shaping caps peak impacts to ~0.33 (matching blur-nx), adds a
+# crisp 70 ms transient kick on hits/shifts, and smoothly fades sustained buzz down to a subtle road texture.
+input_rumble_shaped = true
+input_rumble_strength = 60
+input_rumble_gate = 6
+input_rumble_floor = 8
+input_rumble_cap = 55
+input_rumble_gamma = 180
+input_rumble_kick = 50
+input_rumble_kick_ms = 70
+input_rumble_sustain = 50
+input_rumble_fade_ms = 320
+input_rumble_fade_floor = 15
+input_rumble_blend = 12
+input_rumble_other_hand = 65
+input_rumble_low_hz = 155
+input_rumble_low_hz_hit = 115
+input_rumble_high_hz = 230
+input_rumble_high_hz_hit = 285
+input_rumble_release_ms = 30
+input_rumble_hold_ms = 1000

@@ -1,0 +1,53 @@
+# juiced2-nx: shipped settings with diagnostics, file logging, profiler, and libnx call counters off, for playing.
+# Copy over juiced2.toml next to juiced2-nx.nro.
+
+log_level = "off"
+log_file_writer = false
+banjo_stall_watch_seconds = 0
+switch_profile_stacks = false
+banjo_cpu_profiler = false
+banjo_show_profiler = false
+banjo_show_fps = false
+switch_perf_count_calls = false
+
+msaa_level = 1
+frame_cap = "30"
+input_xbox_layout = false
+input_joycon_sideways = true
+input_joycon_sideways_stick = true
+
+[input_p1]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""
+
+[input_p2]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""

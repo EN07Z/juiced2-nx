@@ -1,0 +1,54 @@
+# juiced2-nx (Juiced 2: Hot Import Nights on the Switch, Renut's renderer on deko3d)
+# Shipped configuration with logging, stall watchdog, and CPU profiling enabled.
+# Copy over juiced2.toml next to juiced2-nx.nro (built-in defaults come from app/juiced2_switch_defaults.toml).
+
+log_level = "info"
+log_file_writer = true
+banjo_stall_watch_seconds = 1
+switch_profile_stacks = true
+switch_profile_stacks_ms = 5
+banjo_cpu_profiler = false
+banjo_show_profiler = false
+banjo_show_fps = false
+
+msaa_level = 1
+frame_cap = "30"
+input_xbox_layout = false
+input_joycon_sideways = true
+input_joycon_sideways_stick = true
+
+[input_p1]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""
+
+[input_p2]
+a = ""
+b = ""
+x = ""
+y = ""
+lb = ""
+rb = ""
+lt = ""
+rt = ""
+start = ""
+back = ""
+ls = ""
+rs = ""
+up = ""
+down = ""
+left = ""
+right = ""

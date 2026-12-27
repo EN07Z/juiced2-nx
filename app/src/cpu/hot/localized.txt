@@ -1,0 +1,10 @@
+# juiced2-nx: localized native copies carrying hand-written inline natives (app/src/cpu/hot/hand.txt).
+823E3020 XDK CRT memcpy (hand-written native, banjo-nx's n_82C111C0)
+823E0410 XDK CRT memset (hand-written native, banjo-nx's n_82C116F0)
+823E3478 XDK CRT word copy (hand-written native, n_J2WordCopy)
+82083728 3x4 affine matrix multiply (hand-written NEON native, n_J2Mat3x4Mul)
+82239B08 3x4 affine matrix inverse (hand-written native, n_J2Mat3x4Inv)
+8224A2D0 Crowd spectator bone-batch appender (hand-written NEON native, n_J2CrowdAppendBones)
+8242DFD8 XDK XMemCpy (hand-written native, n_J2XMemCpy)
+822597F0 Morph target 2-pass NEON SAXPY (hand-written NEON native, n_J2MorphSaxpy)
+822D6DC0 Shader technique index selector (hand-written native, n_J2SelectTechnique)

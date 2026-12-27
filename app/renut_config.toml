@@ -1,0 +1,55 @@
+# juiced2-nx (Juiced 2: Hot Import Nights, title 545107D5) - ReXGlue codegen configuration.
+
+includes = [
+"config/renut_funcs.toml",
+"config/renut_hooks.toml",
+"overrides.toml",
+]
+
+# Universal optimised codegen keys:
+cr_as_local = true
+ctr_as_local = true
+xer_as_local = true
+reserved_as_local = true
+skip_msr = true
+dform_disp_split = true
+fctiwz_inline = true
+fcti_inline = true
+dcbt_prefetch = true
+rotate_word_shifts = true
+fp_compares_modeless = true
+fp_mode_lookahead = true
+fp_mode_lookahead_past_branch = true
+fp_copy_pairs = true
+fp_copy_forwarding = true
+div_inline = true
+fp_moves_modeless = true
+
+# Register-diet keys audited on Juiced 2 (out/audit_nonarg_full.txt: 47 non-helper ENTRY + 3 RET / 2 callees, HANDOVER 0):
+non_volatile_as_local = true
+non_volatile_as_local_keep = ["v64-v127"]
+elide_lr_stores = true
+non_argument_as_local = true
+non_argument_as_local_keep = [
+    # 47 ENTRY (2 r11, 44 MSVC EH funclets r12, 1 CRT r12) + 3 RET callers / 2 RET callees:
+    0x82121A08, 0x822086A0, 0x82334118, 0x823B3314, 0x823B3354,
+    0x823DD604, 0x823DD62C, 0x823DD8EC, 0x823DD914, 0x823DE184, 0x823DE1A4,
+    0x823E0750, 0x823E0770, 0x823E2FB4, 0x823E2FD4, 0x823E6D08, 0x823E6D34,
+    0x823E6E3C, 0x823E6E5C, 0x823E7EFC, 0x823E7F1C, 0x823E82F4, 0x823E8314,
+    0x823E8488, 0x823E84A8, 0x823E9358, 0x823E9378, 0x823E9628, 0x823E9648,
+    0x823E9878, 0x823E9940,
+    0x8243CB20, 0x8243CB40, 0x8243CE54, 0x8243CE74, 0x8243D1DC, 0x8243D1FC,
+    0x8243DEE8, 0x8243DF08, 0x8243E6F4, 0x8243E714, 0x8243EAD4, 0x8243EAF4,
+    0x82441304, 0x82441324, 0x824442E4, 0x82444304, 0x824448E8, 0x82444914,
+    0x82444F68, 0x82444F88, 0x82476954,
+]
+
+# setjmp / longjmp (0x8243E360 / 0x8243E240: stfd f14,0(r3)..std r13,152(r3) / lfd f14,0(r7)..ld r13,152(r7)).
+setjmp_address = 0x8243E360
+longjmp_address = 0x8243E240
+
+project_name = "renut"
+file_path = "assets/default.xex"
+out_directory_path = "generated"
+
+[functions]

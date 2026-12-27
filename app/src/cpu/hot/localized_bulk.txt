@@ -1,0 +1,999 @@
+# juiced2-nx: bulk localized native copies (none yet).
+820701E8 eligible batch, 44 instructions, 1 direct callees
+82070298 eligible batch, 44 instructions, 1 direct callees
+82070480 eligible batch, 48 instructions, 3 direct callees
+82070578 eligible batch, 66 instructions, 4 direct callees
+82070680 eligible batch, 72 instructions, 4 direct callees
+82070820 eligible batch, 46 instructions, 2 direct callees
+820708D8 eligible batch, 48 instructions, 2 direct callees
+820709F8 eligible batch, 96 instructions, 1 direct callees
+82070BE8 eligible batch, 70 instructions, 0 direct callees
+82070D00 eligible batch, 70 instructions, 4 direct callees
+82070E18 eligible batch, 56 instructions, 3 direct callees
+82070EF8 eligible batch, 44 instructions, 2 direct callees
+82070FA8 eligible batch, 270 instructions, 2 direct callees
+82071478 eligible batch, 64 instructions, 3 direct callees
+82071578 eligible batch, 64 instructions, 2 direct callees
+82071678 eligible batch, 70 instructions, 2 direct callees
+82071790 eligible batch, 280 instructions, 4 direct callees
+82071BF0 eligible batch, 76 instructions, 0 direct callees
+82071D20 eligible batch, 100 instructions, 3 direct callees
+82071EB0 eligible batch, 42 instructions, 0 direct callees
+82071F58 eligible batch, 56 instructions, 2 direct callees
+82072038 eligible batch, 276 instructions, 0 direct callees
+82072488 eligible batch, 96 instructions, 4 direct callees
+82072608 eligible batch, 288 instructions, 1 direct callees
+82072A88 eligible batch, 90 instructions, 0 direct callees
+82072CD8 eligible batch, 158 instructions, 1 direct callees
+82072F50 eligible batch, 66 instructions, 1 direct callees
+820730E8 eligible batch, 62 instructions, 2 direct callees
+820731E0 eligible batch, 58 instructions, 2 direct callees
+820732C8 eligible batch, 60 instructions, 4 direct callees
+820733B8 eligible batch, 100 instructions, 8 direct callees
+82073548 eligible batch, 88 instructions, 3 direct callees
+82073780 eligible batch, 114 instructions, 6 direct callees
+82073960 eligible batch, 66 instructions, 6 direct callees
+82073A68 eligible batch, 60 instructions, 6 direct callees
+82073C60 eligible batch, 154 instructions, 7 direct callees
+82073EC8 eligible batch, 162 instructions, 7 direct callees
+82074160 eligible batch, 40 instructions, 2 direct callees
+82074200 eligible batch, 68 instructions, 5 direct callees
+82074418 eligible batch, 58 instructions, 0 direct callees
+82074500 eligible batch, 54 instructions, 7 direct callees
+820745D8 eligible batch, 84 instructions, 6 direct callees
+820747C0 eligible batch, 80 instructions, 4 direct callees
+82074900 eligible batch, 326 instructions, 7 direct callees
+82074E18 eligible batch, 110 instructions, 2 direct callees
+82074FD0 eligible batch, 100 instructions, 8 direct callees
+82075160 eligible batch, 114 instructions, 4 direct callees
+820753A0 eligible batch, 60 instructions, 0 direct callees
+82075490 eligible batch, 82 instructions, 2 direct callees
+820755D8 eligible batch, 42 instructions, 0 direct callees
+82075680 eligible batch, 56 instructions, 1 direct callees
+82075760 eligible batch, 100 instructions, 5 direct callees
+820758F0 eligible batch, 74 instructions, 3 direct callees
+82075A18 eligible batch, 44 instructions, 3 direct callees
+82075B50 eligible batch, 2182 instructions, 120 direct callees
+82077D68 eligible batch, 110 instructions, 8 direct callees
+82077F20 eligible batch, 652 instructions, 33 direct callees
+82078950 eligible batch, 50 instructions, 2 direct callees
+82078A18 eligible batch, 44 instructions, 5 direct callees
+82078AC8 eligible batch, 538 instructions, 18 direct callees
+82079330 eligible batch, 130 instructions, 4 direct callees
+82079538 eligible batch, 504 instructions, 25 direct callees
+82079D18 eligible batch, 70 instructions, 9 direct callees
+82079E30 eligible batch, 104 instructions, 6 direct callees
+82079FD0 eligible batch, 392 instructions, 23 direct callees
+8207A5F0 eligible batch, 74 instructions, 0 direct callees
+8207A718 eligible batch, 74 instructions, 6 direct callees
+8207A8A8 eligible batch, 48 instructions, 2 direct callees
+8207A9D0 eligible batch, 210 instructions, 1 direct callees
+8207AD18 eligible batch, 114 instructions, 4 direct callees
+8207AEE0 eligible batch, 80 instructions, 0 direct callees
+8207B020 eligible batch, 96 instructions, 1 direct callees
+8207B1A0 eligible batch, 60 instructions, 1 direct callees
+8207B290 eligible batch, 196 instructions, 13 direct callees
+8207B630 eligible batch, 46 instructions, 2 direct callees
+8207B838 eligible batch, 180 instructions, 3 direct callees
+8207BB08 eligible batch, 100 instructions, 8 direct callees
+8207BD70 eligible batch, 70 instructions, 4 direct callees
+8207BE88 eligible batch, 186 instructions, 6 direct callees
+8207C170 eligible batch, 74 instructions, 2 direct callees
+8207C2E8 eligible batch, 110 instructions, 0 direct callees
+8207C530 eligible batch, 580 instructions, 20 direct callees
+8207CE40 eligible batch, 174 instructions, 15 direct callees
+8207D0F8 eligible batch, 162 instructions, 8 direct callees
+8207D3C8 eligible batch, 74 instructions, 1 direct callees
+8207D560 eligible batch, 56 instructions, 6 direct callees
+8207D708 eligible batch, 44 instructions, 5 direct callees
+8207D7B8 eligible batch, 40 instructions, 0 direct callees
+8207D858 eligible batch, 40 instructions, 0 direct callees
+8207D8F8 eligible batch, 70 instructions, 0 direct callees
+8207DA10 eligible batch, 70 instructions, 0 direct callees
+8207DC30 eligible batch, 42 instructions, 2 direct callees
+8207DCD8 eligible batch, 156 instructions, 9 direct callees
+8207E000 eligible batch, 60 instructions, 4 direct callees
+8207E0F0 eligible batch, 62 instructions, 3 direct callees
+8207E1E8 eligible batch, 88 instructions, 2 direct callees
+8207E348 eligible batch, 448 instructions, 22 direct callees
+8207EA48 eligible batch, 70 instructions, 5 direct callees
+8207EB60 eligible batch, 84 instructions, 2 direct callees
+8207ECB0 eligible batch, 58 instructions, 1 direct callees
+8207ED98 eligible batch, 60 instructions, 2 direct callees
+8207EE88 eligible batch, 60 instructions, 2 direct callees
+8207EFF0 eligible batch, 70 instructions, 4 direct callees
+8207F1A0 eligible batch, 58 instructions, 4 direct callees
+8207F320 eligible batch, 126 instructions, 10 direct callees
+8207F588 eligible batch, 72 instructions, 7 direct callees
+8207F710 eligible batch, 48 instructions, 7 direct callees
+8207F7D0 eligible batch, 76 instructions, 10 direct callees
+8207F9F0 eligible batch, 74 instructions, 3 direct callees
+8207FB18 eligible batch, 40 instructions, 2 direct callees
+8207FBB8 eligible batch, 42 instructions, 0 direct callees
+8207FC60 eligible batch, 64 instructions, 2 direct callees
+8207FDC0 eligible batch, 70 instructions, 3 direct callees
+8207FED8 eligible batch, 464 instructions, 5 direct callees
+82080618 eligible batch, 108 instructions, 3 direct callees
+820807C8 eligible batch, 374 instructions, 3 direct callees
+82080DA0 eligible batch, 100 instructions, 2 direct callees
+82080F30 eligible batch, 76 instructions, 0 direct callees
+820810D0 eligible batch, 44 instructions, 2 direct callees
+82081180 eligible batch, 44 instructions, 2 direct callees
+82081230 eligible batch, 44 instructions, 2 direct callees
+820812E0 eligible batch, 50 instructions, 2 direct callees
+820813A8 eligible batch, 50 instructions, 2 direct callees
+82081470 eligible batch, 42 instructions, 2 direct callees
+82081518 eligible batch, 48 instructions, 2 direct callees
+82081880 eligible batch, 50 instructions, 1 direct callees
+820819E0 eligible batch, 52 instructions, 4 direct callees
+82081AB0 eligible batch, 62 instructions, 1 direct callees
+82081C38 eligible batch, 68 instructions, 3 direct callees
+82081E50 eligible batch, 42 instructions, 2 direct callees
+82081EF8 eligible batch, 62 instructions, 3 direct callees
+82081FF0 eligible batch, 138 instructions, 5 direct callees
+82082288 eligible batch, 248 instructions, 3 direct callees
+82082808 eligible batch, 194 instructions, 5 direct callees
+82082B10 eligible batch, 56 instructions, 7 direct callees
+82082C50 eligible batch, 44 instructions, 2 direct callees
+82082DE0 eligible batch, 62 instructions, 3 direct callees
+82082ED8 eligible batch, 76 instructions, 3 direct callees
+82083068 eligible batch, 132 instructions, 2 direct callees
+82083A18 eligible batch, 58 instructions, 7 direct callees
+82083B00 eligible batch, 52 instructions, 0 direct callees
+82083D48 eligible batch, 68 instructions, 4 direct callees
+82083E58 eligible batch, 46 instructions, 0 direct callees
+82083F78 eligible batch, 866 instructions, 16 direct callees
+82084D00 eligible batch, 314 instructions, 9 direct callees
+820851E8 eligible batch, 168 instructions, 6 direct callees
+82085488 eligible batch, 70 instructions, 5 direct callees
+820855A0 eligible batch, 450 instructions, 9 direct callees
+82085CA8 eligible batch, 254 instructions, 10 direct callees
+820860A0 eligible batch, 52 instructions, 7 direct callees
+82086170 eligible batch, 100 instructions, 1 direct callees
+82086300 eligible batch, 58 instructions, 2 direct callees
+820863E8 eligible batch, 230 instructions, 10 direct callees
+82086780 eligible batch, 188 instructions, 4 direct callees
+82086A70 eligible batch, 172 instructions, 2 direct callees
+82086D20 eligible batch, 178 instructions, 2 direct callees
+82086FE8 eligible batch, 222 instructions, 6 direct callees
+82087360 eligible batch, 120 instructions, 3 direct callees
+82087540 eligible batch, 214 instructions, 13 direct callees
+82087898 eligible batch, 112 instructions, 3 direct callees
+82087A58 eligible batch, 64 instructions, 4 direct callees
+82087B58 eligible batch, 98 instructions, 4 direct callees
+82087CE0 eligible batch, 200 instructions, 23 direct callees
+82088000 eligible batch, 88 instructions, 4 direct callees
+82088160 eligible batch, 88 instructions, 5 direct callees
+820882C0 eligible batch, 88 instructions, 5 direct callees
+82088420 eligible batch, 142 instructions, 1 direct callees
+82088658 eligible batch, 110 instructions, 2 direct callees
+82088810 eligible batch, 124 instructions, 1 direct callees
+82088A00 eligible batch, 58 instructions, 0 direct callees
+82088AE8 eligible batch, 108 instructions, 4 direct callees
+82088C98 eligible batch, 96 instructions, 3 direct callees
+82088E18 eligible batch, 98 instructions, 5 direct callees
+82088FA0 eligible batch, 104 instructions, 5 direct callees
+82089140 eligible batch, 96 instructions, 5 direct callees
+820892C0 eligible batch, 88 instructions, 2 direct callees
+82089420 eligible batch, 208 instructions, 1 direct callees
+82089760 eligible batch, 192 instructions, 1 direct callees
+82089A60 eligible batch, 100 instructions, 0 direct callees
+82089CF0 eligible batch, 164 instructions, 4 direct callees
+82089F80 eligible batch, 434 instructions, 10 direct callees
+8208A648 eligible batch, 118 instructions, 6 direct callees
+8208A820 eligible batch, 76 instructions, 3 direct callees
+8208A950 eligible batch, 104 instructions, 1 direct callees
+8208AAF0 eligible batch, 118 instructions, 1 direct callees
+8208ACC8 eligible batch, 162 instructions, 3 direct callees
+8208AF50 eligible batch, 158 instructions, 3 direct callees
+8208B1C8 eligible batch, 272 instructions, 11 direct callees
+8208B608 eligible batch, 260 instructions, 2 direct callees
+8208BA18 eligible batch, 60 instructions, 5 direct callees
+8208BB08 eligible batch, 42 instructions, 2 direct callees
+8208BBB0 eligible batch, 54 instructions, 7 direct callees
+8208BC88 eligible batch, 64 instructions, 1 direct callees
+8208BD88 eligible batch, 86 instructions, 5 direct callees
+8208BEE0 eligible batch, 130 instructions, 6 direct callees
+8208C0E8 eligible batch, 128 instructions, 5 direct callees
+8208C2E8 eligible batch, 96 instructions, 3 direct callees
+8208C568 eligible batch, 44 instructions, 1 direct callees
+8208C6A0 eligible batch, 44 instructions, 0 direct callees
+8208C750 eligible batch, 44 instructions, 1 direct callees
+8208C800 eligible batch, 60 instructions, 2 direct callees
+8208C8F0 eligible batch, 52 instructions, 0 direct callees
+8208C9C0 eligible batch, 48 instructions, 1 direct callees
+8208CA80 eligible batch, 68 instructions, 4 direct callees
+8208CB90 eligible batch, 48 instructions, 3 direct callees
+8208CC50 eligible batch, 92 instructions, 4 direct callees
+8208CDC0 eligible batch, 40 instructions, 1 direct callees
+8208CE60 eligible batch, 100 instructions, 3 direct callees
+8208CFF0 eligible batch, 88 instructions, 3 direct callees
+8208D2B8 eligible batch, 196 instructions, 2 direct callees
+8208D630 eligible batch, 92 instructions, 3 direct callees
+8208D7A0 eligible batch, 88 instructions, 3 direct callees
+8208D900 eligible batch, 88 instructions, 2 direct callees
+8208DB30 eligible batch, 94 instructions, 4 direct callees
+8208DCA8 eligible batch, 434 instructions, 13 direct callees
+8208E370 eligible batch, 44 instructions, 4 direct callees
+8208E420 eligible batch, 82 instructions, 1 direct callees
+8208E5D8 eligible batch, 208 instructions, 4 direct callees
+8208E918 eligible batch, 234 instructions, 0 direct callees
+8208ED50 eligible batch, 256 instructions, 11 direct callees
+8208F150 eligible batch, 94 instructions, 5 direct callees
+8208F2C8 eligible batch, 152 instructions, 3 direct callees
+8208F528 eligible batch, 222 instructions, 4 direct callees
+8208F8A0 eligible batch, 58 instructions, 0 direct callees
+8208FA30 eligible batch, 54 instructions, 0 direct callees
+8208FB08 eligible batch, 60 instructions, 0 direct callees
+8208FBF8 eligible batch, 60 instructions, 0 direct callees
+8208FFA8 eligible batch, 72 instructions, 4 direct callees
+820900C8 eligible batch, 106 instructions, 7 direct callees
+82090270 eligible batch, 42 instructions, 5 direct callees
+82090318 eligible batch, 104 instructions, 4 direct callees
+820904B8 eligible batch, 82 instructions, 4 direct callees
+82090600 eligible batch, 136 instructions, 4 direct callees
+82090820 eligible batch, 62 instructions, 2 direct callees
+82090918 eligible batch, 150 instructions, 10 direct callees
+82090B70 eligible batch, 134 instructions, 2 direct callees
+82090D88 eligible batch, 104 instructions, 6 direct callees
+82090F28 eligible batch, 66 instructions, 3 direct callees
+82091188 eligible batch, 48 instructions, 3 direct callees
+820912B8 eligible batch, 50 instructions, 1 direct callees
+82091418 eligible batch, 52 instructions, 5 direct callees
+82091798 eligible batch, 70 instructions, 1 direct callees
+820918C8 eligible batch, 44 instructions, 1 direct callees
+82091C48 eligible batch, 80 instructions, 1 direct callees
+82091D88 eligible batch, 48 instructions, 0 direct callees
+82091E48 eligible batch, 54 instructions, 1 direct callees
+82092108 eligible batch, 50 instructions, 2 direct callees
+82092260 eligible batch, 60 instructions, 3 direct callees
+82336F78 PC profile: 34942 samples, 115 instructions
+822BF278 PC profile: 17701 samples, 58 instructions
+8230A6A8 PC profile: 4720 samples, 76 instructions
+82243E60 PC profile: 4311 samples, 116 instructions
+82336780 PC profile: 2728 samples, 79 instructions
+82304510 PC profile: 2517 samples, 199 instructions
+823AA438 PC profile: 2512 samples, 1446 instructions
+822D91F0 PC profile: 2477 samples, 57 instructions
+82244D70 PC profile: 2148 samples, 128 instructions
+82129310 PC profile: 1994 samples, 50 instructions
+822CFB90 PC profile: 1805 samples, 44 instructions
+82330E70 PC profile: 1532 samples, 30 instructions
+82377D90 PC profile: 1311 samples, 80 instructions
+82083858 PC profile: 967 samples, 33 instructions
+8230DF88 PC profile: 946 samples, 149 instructions
+822CFAE0 PC profile: 924 samples, 44 instructions
+8233AB48 PC profile: 663 samples, 76 instructions
+823CE368 PC profile: 614 samples, 275 instructions
+823ACBB0 PC profile: 577 samples, 42 instructions
+823AE840 PC profile: 401 samples, 747 instructions
+822BF410 PC profile: 388 samples, 52 instructions
+8231A578 PC profile: 377 samples, 17 instructions
+8230C910 PC profile: 357 samples, 34 instructions
+8225DF70 PC profile: 353 samples, 26 instructions
+8230E1E0 PC profile: 321 samples, 184 instructions
+823A64A8 PC profile: 299 samples, 117 instructions
+822C49B0 PC profile: 288 samples, 25 instructions
+822C8990 PC profile: 275 samples, 316 instructions
+82282210 PC profile: 262 samples, 58 instructions
+8248DCF0 PC profile: 208 samples, 2262 instructions
+823DB2F0 PC profile: 185 samples, 163 instructions
+82282128 PC profile: 163 samples, 58 instructions
+823A8F50 PC profile: 151 samples, 36 instructions
+822C2C40 PC profile: 141 samples, 112 instructions
+822BE780 PC profile: 139 samples, 90 instructions
+8230C998 PC profile: 115 samples, 31 instructions
+822CEA10 PC profile: 113 samples, 129 instructions
+8243A268 PC profile: 113 samples, 244 instructions
+823AC1E8 PC profile: 113 samples, 82 instructions
+8223FE48 PC profile: 109 samples, 23 instructions
+82081670 PC profile: 104 samples, 38 instructions
+823AF830 PC profile: 96 samples, 748 instructions
+822FE6F8 PC profile: 95 samples, 71 instructions
+8224A688 PC profile: 87 samples, 404 instructions
+82298570 PC profile: 86 samples, 191 instructions
+823A77A8 PC profile: 84 samples, 63 instructions
+822D8A20 PC profile: 79 samples, 33 instructions
+8224B5B8 PC profile: 78 samples, 288 instructions
+8233A180 PC profile: 76 samples, 51 instructions
+8225DC78 PC profile: 71 samples, 26 instructions
+822CEC18 PC profile: 68 samples, 130 instructions
+824961D8 PC profile: 61 samples, 605 instructions
+820B7EC8 PC profile: 61 samples, 28 instructions
+8228A7D0 PC profile: 59 samples, 37 instructions
+82304E28 PC profile: 56 samples, 32 instructions
+823DF538 PC profile: 56 samples, 15 instructions
+823CC198 PC profile: 55 samples, 329 instructions
+82313388 PC profile: 55 samples, 190 instructions
+823E1048 PC profile: 54 samples, 95 instructions
+82254920 PC profile: 54 samples, 79 instructions
+822ACCF8 PC profile: 47 samples, 80 instructions
+82341698 PC profile: 46 samples, 45 instructions
+823DCD98 PC profile: 42 samples, 539 instructions
+8233A2E0 PC profile: 40 samples, 40 instructions
+82314470 PC profile: 37 samples, 41 instructions
+822CF638 PC profile: 37 samples, 199 instructions
+82495E50 PC profile: 36 samples, 225 instructions
+82270560 PC profile: 35 samples, 192 instructions
+823B33A8 PC profile: 35 samples, 50 instructions
+82495A98 PC profile: 34 samples, 225 instructions
+823AC698 PC profile: 32 samples, 51 instructions
+823AC330 PC profile: 31 samples, 51 instructions
+8228F8B8 PC profile: 30 samples, 40 instructions
+822E9B38 PC profile: 25 samples, 456 instructions
+823386E8 PC profile: 22 samples, 88 instructions
+823AC768 PC profile: 22 samples, 91 instructions
+823A2920 PC profile: 22 samples, 73 instructions
+823455E8 PC profile: 21 samples, 1195 instructions
+822BFBB0 PC profile: 19 samples, 195 instructions
+822EE200 PC profile: 19 samples, 947 instructions
+820B9E08 PC profile: 17 samples, 662 instructions
+8248CA30 PC profile: 15 samples, 193 instructions
+823AC8D8 PC profile: 14 samples, 91 instructions
+82368A50 PC profile: 13 samples, 50 instructions
+82263620 PC profile: 13 samples, 145 instructions
+82310798 PC profile: 12 samples, 75 instructions
+82253FA0 PC profile: 12 samples, 82 instructions
+823ACA48 PC profile: 12 samples, 90 instructions
+82490498 PC profile: 11 samples, 249 instructions
+823DF7F0 PC profile: 11 samples, 43 instructions
+823617C8 PC profile: 11 samples, 213 instructions
+822AEB78 PC profile: 11 samples, 253 instructions
+82312BF8 PC profile: 11 samples, 145 instructions
+8233AC78 PC profile: 10 samples, 101 instructions
+8248D6A0 PC profile: 9 samples, 165 instructions
+823CA0A8 PC profile: 9 samples, 98 instructions
+82362640 PC profile: 9 samples, 420 instructions
+8209A838 PC profile: 9 samples, 64 instructions
+822BEE38 PC profile: 9 samples, 80 instructions
+82495770 PC profile: 8 samples, 202 instructions
+823AC400 PC profile: 8 samples, 166 instructions
+823CB988 PC profile: 6 samples, 417 instructions
+823349A8 PC profile: 6 samples, 41 instructions
+823ABB38 PC profile: 5 samples, 427 instructions
+823A8408 PC profile: 5 samples, 108 instructions
+823DC030 PC profile: 4 samples, 42 instructions
+823C9768 PC profile: 3 samples, 578 instructions
+82338848 PC profile: 3 samples, 44 instructions
+823B67C8 PC profile: 3 samples, 105 instructions
+823CC038 PC profile: 2 samples, 88 instructions
+823C8C48 PC profile: 1 samples, 57 instructions
+822D5C28 6 console samples, 42 instructions, 2 direct callees
+820A4D00 5 console samples, 98 instructions, 5 direct callees
+823DE9F8 3 console samples, 54 instructions, 0 direct callees
+82382478 3 console samples, 208 instructions, 9 direct callees
+823DE928 2 console samples, 52 instructions, 0 direct callees
+823DB580 2 console samples, 258 instructions, 1 direct callees
+822A0D70 2 console samples, 522 instructions, 11 direct callees
+82380368 2 console samples, 42 instructions, 1 direct callees
+822BE3D0 2 console samples, 72 instructions, 5 direct callees
+82280170 1 console samples, 50 instructions, 1 direct callees
+824414D8 1 console samples, 1170 instructions, 13 direct callees
+8248B798 1 console samples, 354 instructions, 3 direct callees
+823D5D08 1 console samples, 50 instructions, 0 direct callees
+822EF0D0 off 1 console samples, 88 instructions, 4 direct callees (off: guard races across worker threads reading/writing shared 0x408fa540)
+82335CD8 1 console samples, 62 instructions, 4 direct callees
+82305830 1 console samples, 40 instructions, 1 direct callees
+820F9288 1 console samples, 168 instructions, 5 direct callees
+822BD8D0 1 console samples, 128 instructions, 8 direct callees
+822DA008 1 console samples, 48 instructions, 2 direct callees
+822C3468 1 console samples, 272 instructions, 4 direct callees
+82280E30 1 console samples, 72 instructions, 5 direct callees
+82107CA8 1 console samples, 114 instructions, 0 direct callees
+823011A8 1 console samples, 56 instructions, 1 direct callees
+821E46E0 1 console samples, 58 instructions, 0 direct callees
+8210BE80 1 console samples, 80 instructions, 0 direct callees
+823347F0 1 console samples, 66 instructions, 4 direct callees
+82144CC0 1 console samples, 50 instructions, 0 direct callees
+8224BD80 1 console samples, 60 instructions, 3 direct callees
+8236DC30 1 console samples, 74 instructions, 0 direct callees
+8225DB10 1 console samples, 56 instructions, 1 direct callees
+820F8D40 1 console samples, 232 instructions, 1 direct callees
+82304830 1 console samples, 132 instructions, 7 direct callees
+822FC8E8 1 console samples, 42 instructions, 4 direct callees
+82147630 1 console samples, 50 instructions, 3 direct callees
+82092540 eligible batch, 70 instructions, 4 direct callees
+82092780 eligible batch, 64 instructions, 4 direct callees
+82092880 eligible batch, 48 instructions, 3 direct callees
+82092940 eligible batch, 94 instructions, 6 direct callees
+82092C10 eligible batch, 44 instructions, 2 direct callees
+82092D38 eligible batch, 78 instructions, 5 direct callees
+82092EF0 eligible batch, 82 instructions, 5 direct callees
+82093128 eligible batch, 62 instructions, 1 direct callees
+82093220 eligible batch, 508 instructions, 9 direct callees
+82093A10 eligible batch, 88 instructions, 4 direct callees
+82093B70 eligible batch, 346 instructions, 4 direct callees
+82094240 eligible batch, 52 instructions, 1 direct callees
+82094310 eligible batch, 54 instructions, 1 direct callees
+820943E8 eligible batch, 42 instructions, 1 direct callees
+82094490 eligible batch, 106 instructions, 1 direct callees
+82094638 eligible batch, 152 instructions, 6 direct callees
+82094898 eligible batch, 86 instructions, 2 direct callees
+820949F0 eligible batch, 92 instructions, 2 direct callees
+82094B60 eligible batch, 78 instructions, 6 direct callees
+82094CF8 eligible batch, 286 instructions, 1 direct callees
+82095170 eligible batch, 120 instructions, 8 direct callees
+82095508 eligible batch, 212 instructions, 15 direct callees
+82095858 eligible batch, 54 instructions, 4 direct callees
+82095930 eligible batch, 80 instructions, 3 direct callees
+82095A70 eligible batch, 70 instructions, 3 direct callees
+82095B88 eligible batch, 92 instructions, 4 direct callees
+82095CF8 eligible batch, 254 instructions, 12 direct callees
+82096160 eligible batch, 324 instructions, 6 direct callees
+82096670 eligible batch, 146 instructions, 10 direct callees
+820968B8 eligible batch, 172 instructions, 6 direct callees
+82096C88 eligible batch, 86 instructions, 3 direct callees
+82096DE0 eligible batch, 56 instructions, 3 direct callees
+82096EC0 eligible batch, 148 instructions, 3 direct callees
+82097110 eligible batch, 120 instructions, 3 direct callees
+820972F0 eligible batch, 66 instructions, 3 direct callees
+820973F8 eligible batch, 52 instructions, 3 direct callees
+820974C8 eligible batch, 212 instructions, 3 direct callees
+82097818 eligible batch, 196 instructions, 15 direct callees
+82097B28 eligible batch, 96 instructions, 2 direct callees
+82097DF8 eligible batch, 74 instructions, 2 direct callees
+82098118 eligible batch, 482 instructions, 8 direct callees
+82098A40 eligible batch, 46 instructions, 3 direct callees
+82098B50 eligible batch, 98 instructions, 5 direct callees
+82098CD8 eligible batch, 58 instructions, 1 direct callees
+82098DC0 eligible batch, 656 instructions, 18 direct callees
+82099800 eligible batch, 70 instructions, 7 direct callees
+82099918 eligible batch, 88 instructions, 4 direct callees
+82099A78 eligible batch, 628 instructions, 35 direct callees
+8209A448 eligible batch, 50 instructions, 1 direct callees
+8209A9D0 eligible batch, 130 instructions, 2 direct callees
+8209ABD8 eligible batch, 50 instructions, 1 direct callees
+8209ACA0 eligible batch, 1074 instructions, 35 direct callees
+8209BDF8 eligible batch, 108 instructions, 4 direct callees
+8209BFA8 eligible batch, 650 instructions, 63 direct callees
+8209C9D0 eligible batch, 650 instructions, 51 direct callees
+8209D3F8 eligible batch, 86 instructions, 4 direct callees
+8209D550 eligible batch, 512 instructions, 36 direct callees
+8209DD50 eligible batch, 472 instructions, 15 direct callees
+8209E768 eligible batch, 180 instructions, 4 direct callees
+8209EA38 eligible batch, 112 instructions, 2 direct callees
+8209EBF8 eligible batch, 132 instructions, 6 direct callees
+8209EE60 eligible batch, 48 instructions, 5 direct callees
+8209EF20 eligible batch, 130 instructions, 3 direct callees
+8209F4D8 eligible batch, 120 instructions, 8 direct callees
+8209F8D0 eligible batch, 46 instructions, 6 direct callees
+820A0980 eligible batch, 190 instructions, 9 direct callees
+820A1120 eligible batch, 48 instructions, 1 direct callees
+820A1400 eligible batch, 46 instructions, 1 direct callees
+820A14F0 eligible batch, 324 instructions, 13 direct callees
+820A1C70 eligible batch, 268 instructions, 10 direct callees
+820A20A0 eligible batch, 286 instructions, 10 direct callees
+820A2518 eligible batch, 328 instructions, 18 direct callees
+820A2A68 eligible batch, 98 instructions, 5 direct callees
+820A2BF0 eligible batch, 52 instructions, 3 direct callees
+820A2CC0 eligible batch, 60 instructions, 6 direct callees
+820A2F00 eligible batch, 314 instructions, 13 direct callees
+820A33E8 eligible batch, 96 instructions, 4 direct callees
+820A3568 eligible batch, 74 instructions, 4 direct callees
+820A3690 eligible batch, 54 instructions, 5 direct callees
+820A3AB0 eligible batch, 90 instructions, 5 direct callees
+820A4658 eligible batch, 124 instructions, 7 direct callees
+820A4848 eligible batch, 54 instructions, 3 direct callees
+820A4920 eligible batch, 58 instructions, 3 direct callees
+820A4A08 eligible batch, 110 instructions, 1 direct callees
+820A4BC0 eligible batch, 80 instructions, 1 direct callees
+820A5110 eligible batch, 56 instructions, 3 direct callees
+820A51F0 eligible batch, 126 instructions, 5 direct callees
+820A6008 eligible batch, 74 instructions, 5 direct callees
+820A6130 eligible batch, 264 instructions, 8 direct callees
+820A6550 eligible batch, 54 instructions, 1 direct callees
+820A6998 eligible batch, 52 instructions, 3 direct callees
+820A6A68 eligible batch, 138 instructions, 10 direct callees
+820A6F68 eligible batch, 208 instructions, 11 direct callees
+820A72A8 eligible batch, 154 instructions, 8 direct callees
+820A77E8 eligible batch, 100 instructions, 4 direct callees
+820A7978 eligible batch, 56 instructions, 1 direct callees
+820A7A58 eligible batch, 108 instructions, 10 direct callees
+820A7CC8 eligible batch, 266 instructions, 8 direct callees
+820A80F0 eligible batch, 80 instructions, 6 direct callees
+820A8230 eligible batch, 102 instructions, 8 direct callees
+820A83C8 eligible batch, 54 instructions, 4 direct callees
+820A84A0 eligible batch, 62 instructions, 2 direct callees
+820A8598 eligible batch, 74 instructions, 4 direct callees
+820A86C0 eligible batch, 66 instructions, 5 direct callees
+820A87C8 eligible batch, 78 instructions, 2 direct callees
+820A8A10 eligible batch, 106 instructions, 5 direct callees
+820A8CD0 eligible batch, 172 instructions, 12 direct callees
+820A9DE0 eligible batch, 92 instructions, 4 direct callees
+820A9F88 eligible batch, 86 instructions, 7 direct callees
+820AA0E0 eligible batch, 96 instructions, 6 direct callees
+820AA2E8 eligible batch, 46 instructions, 2 direct callees
+820AA6D0 eligible batch, 340 instructions, 5 direct callees
+820AAC20 eligible batch, 52 instructions, 6 direct callees
+820AACF0 eligible batch, 74 instructions, 4 direct callees
+820AB270 eligible batch, 184 instructions, 4 direct callees
+820AB9A0 eligible batch, 186 instructions, 10 direct callees
+820ABC88 eligible batch, 380 instructions, 9 direct callees
+820AC2B0 eligible batch, 68 instructions, 4 direct callees
+820AC3C0 eligible batch, 146 instructions, 3 direct callees
+820AC7F0 eligible batch, 250 instructions, 3 direct callees
+820AD058 eligible batch, 134 instructions, 3 direct callees
+820AD390 eligible batch, 48 instructions, 3 direct callees
+820AD788 eligible batch, 78 instructions, 4 direct callees
+820ADB78 eligible batch, 60 instructions, 1 direct callees
+820ADD30 eligible batch, 108 instructions, 3 direct callees
+820ADF58 eligible batch, 112 instructions, 5 direct callees
+820AE118 eligible batch, 178 instructions, 6 direct callees
+820AE3E0 eligible batch, 68 instructions, 2 direct callees
+820AE4F0 eligible batch, 130 instructions, 4 direct callees
+820AE6F8 eligible batch, 88 instructions, 3 direct callees
+820AE858 eligible batch, 148 instructions, 6 direct callees
+820AEAA8 eligible batch, 90 instructions, 3 direct callees
+820AEC10 eligible batch, 146 instructions, 3 direct callees
+820AF4A0 eligible batch, 66 instructions, 2 direct callees
+820AF750 eligible batch, 104 instructions, 5 direct callees
+820AF940 eligible batch, 80 instructions, 2 direct callees
+820AFD18 eligible batch, 208 instructions, 8 direct callees
+820B0058 eligible batch, 210 instructions, 6 direct callees
+820B03A0 eligible batch, 770 instructions, 14 direct callees
+820B0FF8 eligible batch, 48 instructions, 4 direct callees
+820B1328 eligible batch, 536 instructions, 20 direct callees
+820B1D68 eligible batch, 252 instructions, 6 direct callees
+820B2C58 eligible batch, 50 instructions, 1 direct callees
+820B2D68 eligible batch, 158 instructions, 11 direct callees
+820B3050 eligible batch, 46 instructions, 3 direct callees
+820B3418 eligible batch, 88 instructions, 6 direct callees
+820B3578 eligible batch, 266 instructions, 9 direct callees
+820B39A0 eligible batch, 80 instructions, 3 direct callees
+820B3B60 eligible batch, 316 instructions, 17 direct callees
+820B4100 eligible batch, 114 instructions, 5 direct callees
+820B42C8 eligible batch, 40 instructions, 3 direct callees
+820B4810 eligible batch, 90 instructions, 8 direct callees
+820B4978 eligible batch, 168 instructions, 12 direct callees
+820B4C18 eligible batch, 80 instructions, 3 direct callees
+820B4DE8 eligible batch, 152 instructions, 11 direct callees
+820B50B8 eligible batch, 696 instructions, 14 direct callees
+820B5B98 eligible batch, 60 instructions, 3 direct callees
+820B5D30 eligible batch, 46 instructions, 3 direct callees
+820B63D0 eligible batch, 220 instructions, 13 direct callees
+820B6740 eligible batch, 80 instructions, 3 direct callees
+820B6950 eligible batch, 164 instructions, 11 direct callees
+820B6CD0 eligible batch, 58 instructions, 3 direct callees
+820B6DB8 eligible batch, 172 instructions, 10 direct callees
+820B7108 eligible batch, 120 instructions, 2 direct callees
+820B72E8 eligible batch, 190 instructions, 14 direct callees
+820B7A58 eligible batch, 236 instructions, 4 direct callees
+820B7FB0 eligible batch, 42 instructions, 1 direct callees
+820B8218 eligible batch, 74 instructions, 3 direct callees
+820B8340 eligible batch, 142 instructions, 7 direct callees
+820B8608 eligible batch, 40 instructions, 1 direct callees
+820B8858 eligible batch, 108 instructions, 6 direct callees
+820B8A90 eligible batch, 338 instructions, 7 direct callees
+820B8FE0 eligible batch, 124 instructions, 7 direct callees
+820B9258 eligible batch, 484 instructions, 3 direct callees
+820B99E8 eligible batch, 220 instructions, 15 direct callees
+820B9D58 eligible batch, 44 instructions, 3 direct callees
+820BAA08 eligible batch, 50 instructions, 4 direct callees
+820BAB78 eligible batch, 74 instructions, 4 direct callees
+820BADE8 eligible batch, 1428 instructions, 22 direct callees
+820BC490 eligible batch, 124 instructions, 2 direct callees
+820BCC78 eligible batch, 296 instructions, 6 direct callees
+820BD118 eligible batch, 168 instructions, 4 direct callees
+820BF108 eligible batch, 638 instructions, 18 direct callees
+820BFB00 eligible batch, 634 instructions, 27 direct callees
+820C05A8 eligible batch, 270 instructions, 28 direct callees
+820C09E0 eligible batch, 68 instructions, 8 direct callees
+820C0AF0 eligible batch, 210 instructions, 25 direct callees
+820C0E38 eligible batch, 380 instructions, 16 direct callees
+820C15B0 eligible batch, 94 instructions, 14 direct callees
+820C1980 eligible batch, 136 instructions, 8 direct callees
+820C1BA0 eligible batch, 224 instructions, 15 direct callees
+820C1F20 eligible batch, 116 instructions, 7 direct callees
+820C20F0 eligible batch, 218 instructions, 20 direct callees
+820C2500 eligible batch, 84 instructions, 5 direct callees
+820C2650 eligible batch, 106 instructions, 7 direct callees
+820C27F8 eligible batch, 1008 instructions, 29 direct callees
+820C37B8 eligible batch, 94 instructions, 6 direct callees
+820C3930 eligible batch, 310 instructions, 11 direct callees
+820C3E50 eligible batch, 140 instructions, 4 direct callees
+820C4080 eligible batch, 90 instructions, 9 direct callees
+820C41E8 eligible batch, 40 instructions, 3 direct callees
+820C4288 eligible batch, 54 instructions, 6 direct callees
+820C4BC8 eligible batch, 116 instructions, 10 direct callees
+820C5EB0 eligible batch, 332 instructions, 24 direct callees
+820C64B0 eligible batch, 68 instructions, 5 direct callees
+820C65C0 eligible batch, 362 instructions, 8 direct callees
+820C6B68 eligible batch, 146 instructions, 9 direct callees
+820C6ED0 eligible batch, 674 instructions, 20 direct callees
+820C7A98 eligible batch, 268 instructions, 14 direct callees
+820C8030 eligible batch, 832 instructions, 27 direct callees
+820C8D30 eligible batch, 116 instructions, 6 direct callees
+820C8F00 eligible batch, 362 instructions, 11 direct callees
+820C9700 eligible batch, 432 instructions, 9 direct callees
+820C9DC0 eligible batch, 92 instructions, 4 direct callees
+820C9F30 eligible batch, 338 instructions, 16 direct callees
+820CA6D8 eligible batch, 320 instructions, 3 direct callees
+820CABD8 eligible batch, 316 instructions, 12 direct callees
+820CB188 eligible batch, 594 instructions, 18 direct callees
+820CBAD0 eligible batch, 58 instructions, 4 direct callees
+820CBBB8 eligible batch, 134 instructions, 8 direct callees
+820CBE38 eligible batch, 44 instructions, 4 direct callees
+820CC110 eligible batch, 236 instructions, 3 direct callees
+820CC8E8 eligible batch, 192 instructions, 14 direct callees
+820CCBE8 eligible batch, 188 instructions, 11 direct callees
+820CCED8 eligible batch, 124 instructions, 8 direct callees
+820CD0C8 eligible batch, 442 instructions, 20 direct callees
+820CD7B0 eligible batch, 160 instructions, 10 direct callees
+820CDB90 eligible batch, 144 instructions, 9 direct callees
+820CE090 eligible batch, 314 instructions, 18 direct callees
+820CE668 eligible batch, 318 instructions, 10 direct callees
+820CEFA0 eligible batch, 332 instructions, 12 direct callees
+820CF4D0 eligible batch, 158 instructions, 7 direct callees
+820CF748 eligible batch, 1014 instructions, 32 direct callees
+820D0720 eligible batch, 342 instructions, 17 direct callees
+820D0C78 eligible batch, 76 instructions, 4 direct callees
+820D0FD8 eligible batch, 404 instructions, 16 direct callees
+820D1628 eligible batch, 276 instructions, 17 direct callees
+820D1C38 eligible batch, 664 instructions, 24 direct callees
+820D2698 eligible batch, 74 instructions, 4 direct callees
+820D27C0 eligible batch, 916 instructions, 13 direct callees
+820D3738 eligible batch, 50 instructions, 3 direct callees
+820D3800 eligible batch, 42 instructions, 2 direct callees
+820D38A8 eligible batch, 42 instructions, 4 direct callees
+820D3B80 eligible batch, 144 instructions, 5 direct callees
+820D3E40 eligible batch, 54 instructions, 7 direct callees
+820D3F98 eligible batch, 48 instructions, 2 direct callees
+820D40E8 eligible batch, 76 instructions, 6 direct callees
+820D4348 eligible batch, 124 instructions, 2 direct callees
+820D4588 eligible batch, 50 instructions, 1 direct callees
+820D46A8 eligible batch, 76 instructions, 2 direct callees
+820D4838 eligible batch, 242 instructions, 17 direct callees
+820D4DE8 eligible batch, 54 instructions, 2 direct callees
+820D4EC0 eligible batch, 348 instructions, 20 direct callees
+820D5570 eligible batch, 92 instructions, 8 direct callees
+820D56E0 eligible batch, 210 instructions, 15 direct callees
+820D5AA0 eligible batch, 232 instructions, 11 direct callees
+820D5E80 eligible batch, 148 instructions, 9 direct callees
+820D6B10 eligible batch, 102 instructions, 7 direct callees
+820D6ED0 eligible batch, 616 instructions, 20 direct callees
+820D7A60 eligible batch, 760 instructions, 22 direct callees
+820D8640 eligible batch, 1310 instructions, 28 direct callees
+820D9B40 eligible batch, 162 instructions, 6 direct callees
+820D9DC8 eligible batch, 390 instructions, 15 direct callees
+820DA3E0 eligible batch, 122 instructions, 7 direct callees
+820DA8F0 eligible batch, 298 instructions, 15 direct callees
+820DB3E0 eligible batch, 86 instructions, 7 direct callees
+820DB9F8 eligible batch, 498 instructions, 8 direct callees
+820DC1C0 eligible batch, 84 instructions, 7 direct callees
+820DC4D0 eligible batch, 102 instructions, 6 direct callees
+820DCEF8 eligible batch, 132 instructions, 9 direct callees
+820DD1A0 eligible batch, 140 instructions, 5 direct callees
+820DD608 eligible batch, 148 instructions, 8 direct callees
+820DD8F0 eligible batch, 142 instructions, 7 direct callees
+820DDBE0 eligible batch, 212 instructions, 10 direct callees
+820DDFC8 eligible batch, 124 instructions, 8 direct callees
+820DE1B8 eligible batch, 200 instructions, 10 direct callees
+820DE798 eligible batch, 200 instructions, 12 direct callees
+820DEB50 eligible batch, 96 instructions, 4 direct callees
+820DED40 eligible batch, 164 instructions, 3 direct callees
+820DEFD0 eligible batch, 212 instructions, 13 direct callees
+820DF408 eligible batch, 490 instructions, 7 direct callees
+820DFBB0 eligible batch, 290 instructions, 13 direct callees
+820E0168 eligible batch, 136 instructions, 10 direct callees
+820E0388 eligible batch, 190 instructions, 7 direct callees
+820E07B0 eligible batch, 158 instructions, 10 direct callees
+820E0A28 eligible batch, 354 instructions, 11 direct callees
+820E0FB0 eligible batch, 310 instructions, 7 direct callees
+820E14F8 eligible batch, 202 instructions, 7 direct callees
+820E1820 eligible batch, 282 instructions, 5 direct callees
+820E1C88 eligible batch, 98 instructions, 4 direct callees
+820E1E10 eligible batch, 42 instructions, 2 direct callees
+820E1EB8 eligible batch, 56 instructions, 5 direct callees
+820E2020 eligible batch, 646 instructions, 22 direct callees
+820E2C00 eligible batch, 56 instructions, 1 direct callees
+820E2E80 eligible batch, 46 instructions, 1 direct callees
+820E3218 eligible batch, 46 instructions, 4 direct callees
+820E3EA0 eligible batch, 50 instructions, 4 direct callees
+820E3F68 eligible batch, 42 instructions, 4 direct callees
+820E4010 eligible batch, 62 instructions, 2 direct callees
+820E4108 eligible batch, 40 instructions, 2 direct callees
+820E43F8 eligible batch, 56 instructions, 7 direct callees
+820E44D8 eligible batch, 304 instructions, 15 direct callees
+820E4998 eligible batch, 286 instructions, 22 direct callees
+820E4E10 eligible batch, 50 instructions, 4 direct callees
+820E4ED8 eligible batch, 212 instructions, 11 direct callees
+820E5228 eligible batch, 118 instructions, 13 direct callees
+820E59B0 eligible batch, 118 instructions, 12 direct callees
+820E5B88 eligible batch, 210 instructions, 9 direct callees
+820E5ED0 eligible batch, 236 instructions, 8 direct callees
+820E6280 eligible batch, 174 instructions, 10 direct callees
+820E6538 eligible batch, 144 instructions, 14 direct callees
+820E67F0 eligible batch, 180 instructions, 6 direct callees
+820E6AC0 eligible batch, 296 instructions, 6 direct callees
+820E7090 eligible batch, 154 instructions, 7 direct callees
+820E72F8 eligible batch, 302 instructions, 4 direct callees
+820E7808 eligible batch, 72 instructions, 3 direct callees
+820E7928 eligible batch, 168 instructions, 6 direct callees
+820E7CA0 eligible batch, 42 instructions, 3 direct callees
+820E7D48 eligible batch, 86 instructions, 4 direct callees
+820E7F10 eligible batch, 48 instructions, 3 direct callees
+820E8348 eligible batch, 158 instructions, 9 direct callees
+820E9150 eligible batch, 302 instructions, 17 direct callees
+820E9608 eligible batch, 246 instructions, 8 direct callees
+820E9B70 eligible batch, 112 instructions, 2 direct callees
+820E9F98 eligible batch, 42 instructions, 2 direct callees
+820EAAA0 eligible batch, 110 instructions, 3 direct callees
+820EACE0 eligible batch, 186 instructions, 5 direct callees
+820EAFC8 eligible batch, 120 instructions, 5 direct callees
+820EB1A8 eligible batch, 142 instructions, 5 direct callees
+820EB3E0 eligible batch, 134 instructions, 5 direct callees
+820EB5F8 eligible batch, 142 instructions, 5 direct callees
+820EB830 eligible batch, 134 instructions, 5 direct callees
+820EBA48 eligible batch, 166 instructions, 4 direct callees
+820EBCE0 eligible batch, 166 instructions, 4 direct callees
+820EBF78 eligible batch, 152 instructions, 5 direct callees
+820EC1D8 eligible batch, 158 instructions, 4 direct callees
+820ECB90 eligible batch, 372 instructions, 7 direct callees
+820ED2C8 eligible batch, 184 instructions, 5 direct callees
+820ED5A8 eligible batch, 562 instructions, 6 direct callees
+820EDFD8 eligible batch, 78 instructions, 4 direct callees
+820EE110 eligible batch, 120 instructions, 3 direct callees
+820EE450 eligible batch, 122 instructions, 5 direct callees
+820EE638 eligible batch, 372 instructions, 6 direct callees
+820EEC08 eligible batch, 48 instructions, 2 direct callees
+820EEEC0 eligible batch, 156 instructions, 4 direct callees
+820EF130 eligible batch, 392 instructions, 16 direct callees
+820EFE00 eligible batch, 134 instructions, 6 direct callees
+820F0018 eligible batch, 134 instructions, 5 direct callees
+820F0230 eligible batch, 138 instructions, 4 direct callees
+820F0458 eligible batch, 158 instructions, 4 direct callees
+820F06D0 eligible batch, 138 instructions, 4 direct callees
+820F0958 eligible batch, 88 instructions, 2 direct callees
+820F1020 eligible batch, 42 instructions, 3 direct callees
+820F10C8 eligible batch, 42 instructions, 1 direct callees
+820F1478 eligible batch, 74 instructions, 4 direct callees
+820F15A0 eligible batch, 62 instructions, 3 direct callees
+820F1800 eligible batch, 80 instructions, 8 direct callees
+820F1940 eligible batch, 330 instructions, 13 direct callees
+820F1FA8 eligible batch, 768 instructions, 38 direct callees
+820F2CA8 eligible batch, 422 instructions, 19 direct callees
+820F3340 eligible batch, 144 instructions, 5 direct callees
+820F3580 eligible batch, 114 instructions, 13 direct callees
+820F3748 eligible batch, 96 instructions, 12 direct callees
+820F38C8 eligible batch, 64 instructions, 7 direct callees
+820F39C8 eligible batch, 390 instructions, 8 direct callees
+820F3FE0 eligible batch, 58 instructions, 6 direct callees
+820F45B8 eligible batch, 274 instructions, 11 direct callees
+820F4A70 eligible batch, 46 instructions, 3 direct callees
+820F4B78 eligible batch, 254 instructions, 18 direct callees
+820F5098 eligible batch, 504 instructions, 9 direct callees
+820F5878 eligible batch, 86 instructions, 4 direct callees
+820F59D0 eligible batch, 96 instructions, 3 direct callees
+820F5CE8 eligible batch, 140 instructions, 13 direct callees
+820F6788 eligible batch, 146 instructions, 5 direct callees
+820F7160 eligible batch, 338 instructions, 7 direct callees
+820F76A8 eligible batch, 374 instructions, 10 direct callees
+820F7D18 eligible batch, 244 instructions, 23 direct callees
+820F8280 eligible batch, 114 instructions, 5 direct callees
+820F84C8 eligible batch, 302 instructions, 14 direct callees
+820F8980 eligible batch, 182 instructions, 3 direct callees
+820F98C8 eligible batch, 62 instructions, 2 direct callees
+820F99C0 eligible batch, 320 instructions, 2 direct callees
+820FA090 eligible batch, 48 instructions, 4 direct callees
+820FA1F0 eligible batch, 66 instructions, 6 direct callees
+820FA2F8 eligible batch, 68 instructions, 8 direct callees
+820FA668 eligible batch, 300 instructions, 2 direct callees
+820FAFE0 eligible batch, 86 instructions, 1 direct callees
+820FB138 eligible batch, 86 instructions, 1 direct callees
+820FB290 eligible batch, 304 instructions, 3 direct callees
+820FB750 eligible batch, 172 instructions, 3 direct callees
+820FBA78 eligible batch, 384 instructions, 8 direct callees
+820FC078 eligible batch, 42 instructions, 2 direct callees
+820FC1B0 eligible batch, 78 instructions, 1 direct callees
+820FC550 eligible batch, 276 instructions, 14 direct callees
+820FC9A0 eligible batch, 60 instructions, 3 direct callees
+820FCED0 eligible batch, 94 instructions, 3 direct callees
+820FD988 eligible batch, 82 instructions, 5 direct callees
+820FDB70 eligible batch, 68 instructions, 6 direct callees
+820FDC80 eligible batch, 102 instructions, 4 direct callees
+820FE018 eligible batch, 100 instructions, 3 direct callees
+820FE1A8 eligible batch, 48 instructions, 6 direct callees
+820FE7A0 eligible batch, 146 instructions, 11 direct callees
+820FE9E8 eligible batch, 58 instructions, 3 direct callees
+820FEAD0 eligible batch, 72 instructions, 4 direct callees
+820FED18 eligible batch, 88 instructions, 5 direct callees
+820FEE78 eligible batch, 750 instructions, 4 direct callees
+820FFA90 eligible batch, 166 instructions, 5 direct callees
+820FFD28 eligible batch, 118 instructions, 6 direct callees
+820FFF00 eligible batch, 84 instructions, 4 direct callees
+82100280 eligible batch, 80 instructions, 2 direct callees
+821003C0 eligible batch, 270 instructions, 11 direct callees
+821007F8 eligible batch, 72 instructions, 5 direct callees
+82100918 eligible batch, 80 instructions, 1 direct callees
+82100A58 eligible batch, 94 instructions, 3 direct callees
+82100C40 eligible batch, 40 instructions, 1 direct callees
+82100CE0 eligible batch, 76 instructions, 5 direct callees
+82100F90 eligible batch, 64 instructions, 4 direct callees
+82101090 eligible batch, 84 instructions, 4 direct callees
+821011E0 eligible batch, 210 instructions, 10 direct callees
+82101528 eligible batch, 162 instructions, 2 direct callees
+82101BA8 eligible batch, 294 instructions, 8 direct callees
+82102040 eligible batch, 98 instructions, 1 direct callees
+82102398 eligible batch, 86 instructions, 3 direct callees
+821024F0 eligible batch, 508 instructions, 13 direct callees
+82102CE0 eligible batch, 548 instructions, 1 direct callees
+82103818 eligible batch, 1130 instructions, 10 direct callees
+821049C0 eligible batch, 330 instructions, 7 direct callees
+82105340 eligible batch, 58 instructions, 5 direct callees
+82105428 eligible batch, 58 instructions, 6 direct callees
+821055D0 eligible batch, 130 instructions, 16 direct callees
+821057D8 eligible batch, 62 instructions, 4 direct callees
+82105950 eligible batch, 40 instructions, 3 direct callees
+821059F0 eligible batch, 54 instructions, 2 direct callees
+82105AC8 eligible batch, 90 instructions, 6 direct callees
+82105C30 eligible batch, 56 instructions, 5 direct callees
+82105D10 eligible batch, 80 instructions, 4 direct callees
+82105E50 eligible batch, 246 instructions, 21 direct callees
+82106248 eligible batch, 310 instructions, 16 direct callees
+82106720 eligible batch, 138 instructions, 2 direct callees
+82106948 eligible batch, 70 instructions, 4 direct callees
+82106A60 eligible batch, 78 instructions, 3 direct callees
+82106B98 eligible batch, 168 instructions, 9 direct callees
+82106E38 eligible batch, 88 instructions, 3 direct callees
+82106F98 eligible batch, 110 instructions, 6 direct callees
+82107150 eligible batch, 66 instructions, 4 direct callees
+82107258 eligible batch, 50 instructions, 1 direct callees
+82107680 eligible batch, 78 instructions, 4 direct callees
+821077B8 eligible batch, 78 instructions, 4 direct callees
+82108038 eligible batch, 56 instructions, 3 direct callees
+82108150 eligible batch, 126 instructions, 4 direct callees
+821086B0 eligible batch, 88 instructions, 5 direct callees
+82108948 eligible batch, 88 instructions, 3 direct callees
+82109160 eligible batch, 106 instructions, 6 direct callees
+82109828 eligible batch, 48 instructions, 4 direct callees
+821098E8 eligible batch, 106 instructions, 4 direct callees
+82109E78 eligible batch, 56 instructions, 4 direct callees
+8210A378 eligible batch, 72 instructions, 5 direct callees
+8210A958 eligible batch, 70 instructions, 7 direct callees
+8210AD00 eligible batch, 80 instructions, 4 direct callees
+8210AE40 eligible batch, 64 instructions, 3 direct callees
+8210AF40 eligible batch, 64 instructions, 3 direct callees
+8210B040 eligible batch, 206 instructions, 5 direct callees
+8210B3C8 eligible batch, 238 instructions, 6 direct callees
+8210BB10 eligible batch, 220 instructions, 4 direct callees
+8210C1C0 eligible batch, 50 instructions, 1 direct callees
+8210C3D0 eligible batch, 76 instructions, 3 direct callees
+8210C5E0 eligible batch, 150 instructions, 5 direct callees
+8210C838 eligible batch, 302 instructions, 9 direct callees
+8210CCF0 eligible batch, 438 instructions, 12 direct callees
+8210D3C8 eligible batch, 78 instructions, 7 direct callees
+8210D500 eligible batch, 90 instructions, 6 direct callees
+8210D988 eligible batch, 56 instructions, 7 direct callees
+8210DA68 eligible batch, 42 instructions, 3 direct callees
+8210DB78 eligible batch, 112 instructions, 9 direct callees
+8210DD38 eligible batch, 658 instructions, 11 direct callees
+8210E8C8 eligible batch, 94 instructions, 9 direct callees
+8210F168 eligible batch, 210 instructions, 2 direct callees
+8210F4B0 eligible batch, 58 instructions, 1 direct callees
+8210F5F8 eligible batch, 348 instructions, 11 direct callees
+8210FED0 eligible batch, 100 instructions, 1 direct callees
+82110060 eligible batch, 96 instructions, 2 direct callees
+821101E0 eligible batch, 146 instructions, 5 direct callees
+82110428 eligible batch, 168 instructions, 5 direct callees
+821106C8 eligible batch, 96 instructions, 2 direct callees
+82110848 eligible batch, 270 instructions, 7 direct callees
+821111E0 eligible batch, 192 instructions, 3 direct callees
+821114E0 eligible batch, 190 instructions, 3 direct callees
+821117D8 eligible batch, 1966 instructions, 33 direct callees
+82113898 eligible batch, 1090 instructions, 12 direct callees
+82116638 eligible batch, 392 instructions, 6 direct callees
+82116C58 eligible batch, 1922 instructions, 18 direct callees
+82118A60 eligible batch, 98 instructions, 2 direct callees
+82118BE8 eligible batch, 52 instructions, 1 direct callees
+82118CB8 eligible batch, 1380 instructions, 28 direct callees
+8211A2A0 eligible batch, 58 instructions, 1 direct callees
+8211A388 eligible batch, 122 instructions, 1 direct callees
+8211A668 eligible batch, 318 instructions, 11 direct callees
+8211B0A8 eligible batch, 98 instructions, 7 direct callees
+8211B230 eligible batch, 188 instructions, 9 direct callees
+8211B520 eligible batch, 540 instructions, 27 direct callees
+8211BE98 eligible batch, 256 instructions, 3 direct callees
+8211C418 eligible batch, 428 instructions, 10 direct callees
+8211CAC8 eligible batch, 288 instructions, 6 direct callees
+8211CF48 eligible batch, 110 instructions, 5 direct callees
+8211D100 eligible batch, 382 instructions, 6 direct callees
+8211D6F8 eligible batch, 54 instructions, 2 direct callees
+8211D998 eligible batch, 552 instructions, 4 direct callees
+8211E688 eligible batch, 730 instructions, 9 direct callees
+8211F2F0 eligible batch, 94 instructions, 7 direct callees
+8211F468 eligible batch, 170 instructions, 7 direct callees
+8211F710 eligible batch, 88 instructions, 7 direct callees
+8211F870 eligible batch, 134 instructions, 8 direct callees
+8211FA88 eligible batch, 102 instructions, 9 direct callees
+8211FC20 eligible batch, 222 instructions, 11 direct callees
+8211FF98 eligible batch, 302 instructions, 13 direct callees
+821207E8 eligible batch, 50 instructions, 4 direct callees
+821208B0 eligible batch, 118 instructions, 8 direct callees
+82120D40 eligible batch, 106 instructions, 4 direct callees
+821211B8 eligible batch, 140 instructions, 13 direct callees
+82121A08 eligible batch, 1346 instructions, 23 direct callees
+82122F68 eligible batch, 298 instructions, 2 direct callees
+821234A8 eligible batch, 278 instructions, 5 direct callees
+82123E78 eligible batch, 254 instructions, 4 direct callees
+82124270 eligible batch, 264 instructions, 5 direct callees
+821247C0 eligible batch, 120 instructions, 3 direct callees
+821249A0 eligible batch, 118 instructions, 3 direct callees
+82124B78 eligible batch, 66 instructions, 2 direct callees
+82127490 eligible batch, 52 instructions, 4 direct callees
+82127640 eligible batch, 78 instructions, 5 direct callees
+82127B68 eligible batch, 56 instructions, 7 direct callees
+82127CA0 eligible batch, 74 instructions, 1 direct callees
+82127DC8 eligible batch, 66 instructions, 3 direct callees
+82128008 eligible batch, 80 instructions, 4 direct callees
+82128148 eligible batch, 142 instructions, 5 direct callees
+82128380 eligible batch, 74 instructions, 3 direct callees
+821289A0 eligible batch, 62 instructions, 4 direct callees
+821293D8 eligible batch, 68 instructions, 7 direct callees
+821296B8 eligible batch, 48 instructions, 2 direct callees
+821297E0 eligible batch, 64 instructions, 2 direct callees
+821298E0 eligible batch, 58 instructions, 2 direct callees
+82129F58 eligible batch, 134 instructions, 7 direct callees
+8212A170 eligible batch, 100 instructions, 5 direct callees
+8212A300 eligible batch, 126 instructions, 3 direct callees
+8212A4F8 eligible batch, 140 instructions, 1 direct callees
+8212A890 eligible batch, 80 instructions, 2 direct callees
+8212A9D0 eligible batch, 64 instructions, 3 direct callees
+8212AAD0 eligible batch, 80 instructions, 3 direct callees
+8212AC10 eligible batch, 86 instructions, 2 direct callees
+8212AD68 eligible batch, 108 instructions, 3 direct callees
+8212AF18 eligible batch, 56 instructions, 3 direct callees
+8212B070 eligible batch, 504 instructions, 21 direct callees
+8212B850 eligible batch, 116 instructions, 7 direct callees
+8212BA20 eligible batch, 114 instructions, 4 direct callees
+8212BED8 eligible batch, 466 instructions, 11 direct callees
+8212C6F0 eligible batch, 240 instructions, 6 direct callees
+8212CAB0 eligible batch, 1136 instructions, 19 direct callees
+8212DCC8 eligible batch, 158 instructions, 5 direct callees
+8212DF88 eligible batch, 76 instructions, 4 direct callees
+8212FA08 eligible batch, 190 instructions, 7 direct callees
+82131398 eligible batch, 54 instructions, 2 direct callees
+82131638 eligible batch, 42 instructions, 2 direct callees
+82131918 eligible batch, 46 instructions, 3 direct callees
+82131AD8 eligible batch, 68 instructions, 3 direct callees
+82131BE8 eligible batch, 56 instructions, 3 direct callees
+82131DD8 eligible batch, 160 instructions, 8 direct callees
+821320B0 eligible batch, 130 instructions, 4 direct callees
+821322B8 eligible batch, 90 instructions, 4 direct callees
+82132420 eligible batch, 68 instructions, 1 direct callees
+821326C0 eligible batch, 96 instructions, 5 direct callees
+82132840 eligible batch, 362 instructions, 11 direct callees
+82132DE8 eligible batch, 64 instructions, 5 direct callees
+82132EE8 eligible batch, 242 instructions, 4 direct callees
+82133450 eligible batch, 108 instructions, 1 direct callees
+82133600 eligible batch, 56 instructions, 1 direct callees
+821338B0 eligible batch, 156 instructions, 7 direct callees
+82133B78 eligible batch, 56 instructions, 2 direct callees
+82133CE8 eligible batch, 64 instructions, 2 direct callees
+82133DE8 eligible batch, 58 instructions, 9 direct callees
+82133ED0 eligible batch, 464 instructions, 12 direct callees
+82134610 eligible batch, 696 instructions, 10 direct callees
+82136820 eligible batch, 192 instructions, 2 direct callees
+82136B20 eligible batch, 528 instructions, 10 direct callees
+82137360 eligible batch, 110 instructions, 6 direct callees
+82137648 eligible batch, 414 instructions, 13 direct callees
+82137CC0 eligible batch, 86 instructions, 6 direct callees
+82137EE0 eligible batch, 80 instructions, 15 direct callees
+82138348 eligible batch, 74 instructions, 7 direct callees
+82138470 eligible batch, 202 instructions, 1 direct callees
+82138A38 eligible batch, 62 instructions, 2 direct callees
+82138B30 eligible batch, 580 instructions, 15 direct callees
+82139788 eligible batch, 48 instructions, 3 direct callees
+82139848 eligible batch, 178 instructions, 11 direct callees
+82139B98 eligible batch, 208 instructions, 3 direct callees
+8213A178 eligible batch, 52 instructions, 3 direct callees
+8213A2C0 eligible batch, 148 instructions, 4 direct callees
+8213A8C8 eligible batch, 284 instructions, 4 direct callees
+8213AD38 eligible batch, 70 instructions, 3 direct callees
+8213AE50 eligible batch, 54 instructions, 3 direct callees
+8213AF28 eligible batch, 164 instructions, 11 direct callees
+8213B1B8 eligible batch, 56 instructions, 6 direct callees
+8223DB60  live 8-car race Main Thread 4.4% morph dispatcher
+8225DE58  live 8-car race Main Thread hot gen
+8229B9A0  live 8-car race hot gen
+82270F60  live 8-car race collision hot gen
+8223A010  live 8-car race hot gen
